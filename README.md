@@ -1,5 +1,5 @@
 # Lab 2 - Colour and Perception
-*_Peter Cheung, version 1.0, 24 Jan 2024_*
+*_Peter Cheung, version 1.1, 22 Jan 2026_*
 
 This lab session has two parts. In the first part, you will experiment with various physiological and psychological phenomenons related to your vision, colour perception and how the brain makes up missing visual information.  In the second part, you will explore how colour images are separated into different colour spaces.
 
