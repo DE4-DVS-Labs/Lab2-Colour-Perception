@@ -1,6 +1,10 @@
 # The Ishihara Colour Test
 
-The pictures (called plates) are shown below from 1 to 12.  Identify the number embedded within the picture and check if you managed to identify all of them correctly [here](assets/ishihara_test/answers.md).
+The pictures (called plates) are shown below from 0 to 12.  Everyone should be able to read Plate 0, so use it to check that you understand the test.  Identify the number embedded within the picture and check if you managed to identify all of them correctly [here](assets/ishihara_test/answers.md).
+
+#### Plate 0:
+
+<p align="center"> <img src="assets/ishihara_test/Ishihara_00.jpg" /> </p><BR>
 
 #### Plate 1:
 

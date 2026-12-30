@@ -1,4 +1,4 @@
-# Answers to the 12 Ishihara plates
+# Answers to the Ishihara plates (0 to 12)
 
 * Plate 0 - 12
 * Plate 1 - 74

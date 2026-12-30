@@ -1,7 +1,7 @@
 # Lab 2 - Colour and Perception
-*_Peter Cheung, version 1.1, 22 Jan 2026_*
+*_Peter Cheung, version 1.2 for 2027_*
 
-This lab session has two parts. In the first part, you will experiment with various physiological and psychological phenomenons related to your vision, colour perception and how the brain makes up missing visual information.  In the second part, you will explore how colour images are separated into different colour spaces.
+This lab session has two parts. In the first part, you will experiment with various physiological and psychological phenomena related to your vision, colour perception and how the brain makes up missing visual information.  In the second part, you will explore how colour images are represented in different colour spaces.
 
 Clone this repo to your laptop and do all your work using your local copy.
 
@@ -19,12 +19,14 @@ Play the video [here](http://www.ee.ic.ac.uk/pcheung/teaching/DE4_DVS/assets/bli
 
 The Ishihara test is a colour vision test designed to detect deficiencies in the long and medium cones.  It consists of one set of pictures containing colour dots with a number embedded within.  Your goal is to identify the number you see in each of them.
 
+>This is not a medical test. The colours on your screen may be wrong, so turn off "night mode" and set the screen to normal brightness.  If you cannot see some of the numbers, this is common: about 1 in 12 men and 1 in 200 women have a colour vision deficiency.  You do not have to share your result.
+
 You can start the test [here](Ishihara_test.md).
 
 ### Task 3 - Reverse colour
 
 1. Get hold of a white sheet of paper and hold it up next to your screen.  
-2. Now stare at white dot in the centre of the American flag in funny colours shown below for 10 seconds or more.  
+2. Now stare at the white dot in the centre of the American flag in funny colours shown below for 10 seconds or more.  
 3. Suddenly switch your gaze to the white sheet of paper.
 
 You should see the American flag in the normal red, white and blue colours.
@@ -35,13 +37,18 @@ Explain the reasons why this happens.
 
 ### Task 4 - Troxler's Fading
 
-Here is another example to demonstrate the Opponent Process Theory.  Play the video [here](http://www.ee.ic.ac.uk/pcheung/teaching/DE4_DVS/assets/purple_dots.mp4) and follow the instruction.  
+This example shows **two** effects at the same time.  Play the video [here](http://www.ee.ic.ac.uk/pcheung/teaching/DE4_DVS/assets/purple_dots.mp4) and follow the instructions.  
 
 <video src="assets/purple_dots.mp4" width="640" height="320" controls></video>
 
-Write down in your logbook the reason of what you see.  Read the wikipedia page on Troxler's fading [here](https://en.wikipedia.org/wiki/Troxler%27s_fading), which explains this phenomenon and relates it to the human visual system.
+Write down in your logbook what you see and the reasons.  Answer these two questions separately:
 
-[Here](http://www.ee.ic.ac.uk/pcheung/teaching/DE4_DVS/assets/blue_circle.mp4) is another experiment to test the phenomenon.  Play the video and comment.
+1. Why do the purple dots **disappear** when you keep your eyes still?  This is Troxler's fading: cells in the visual system stop responding to something that does not change.
+2. Why does the moving **gap** look like a **green** dot?  There is no green in the video.  This is an after-image, as in Task 3, and it is explained by the Opponent Process Theory.
+
+Read the wikipedia page on Troxler's fading [here](https://en.wikipedia.org/wiki/Troxler%27s_fading), which explains this phenomenon and relates it to the human visual system.
+
+[Here](http://www.ee.ic.ac.uk/pcheung/teaching/DE4_DVS/assets/blue_circle.mp4) is another experiment to test Troxler's fading.  Play the video and comment.
 
 <video src="assets/blue_circle.mp4" width="640" height="320" controls></video>
 
@@ -51,25 +58,25 @@ Our brain interprets what we see based on our expectation.  Here is an example. 
 
 <p align="center"> <img src="assets/table.jpg" /> </p><BR>
 
-Here is another example, where our brain see what it expects instead of what hits the retina.  Which square is darker, the one labelled A or B?  Why?
+Here is another example, where our brain sees what it expects instead of what hits the retina.  Which square is darker, the one labelled A or B?  Why?
 
 <p align="center"> <img src="assets/shadow.jpg" /> </p><BR>
 
-To verify the result, you need to use an image editor app and cut out one square and put it next to the other for comparison.
+To verify the result, you need to use an image editor app to cut out one square and put it next to the other for comparison.
 
 ### Task 6 - The Grid Illusion
 
-When you stare at the centre of the grid below, you should see black dots at the intersection appearing and disappearing.  You can read more about it [here](https://en.wikipedia.org/wiki/Grid_illusion).
+When you look at the grid below, you should see black dots appearing and disappearing at the intersections.  Now look directly at one intersection.  Does its black dot stay?  You can read more about it [here](https://en.wikipedia.org/wiki/Grid_illusion).
 
 <p align="center"> <img src="assets/grid.jpg" /> </p><BR>
 
 ### Task 7 - Cafe Wall Illusion
 
-Do you see the following brick wall layers are parallel?  Then measure the boundaries of each layer with a ruler.
+Do the layers of the following brick wall look parallel to you?  Then measure the boundaries of each layer with a ruler.
 
 <p align="center"> <img src="assets/bricks.jpg" /> </p><BR>
 
-This phenomenon is not observed for the following image when the contrast is lower.
+The effect is much weaker in the following image, where the bricks have a similar brightness.  What does this tell you about the cause?
 
 <p align="center"> <img src="assets/cbricks.jpg" /> </p><BR>
 
@@ -78,7 +85,7 @@ You can find out more about this [here](https://en.wikipedia.org/wiki/Café_wall
 
 ### Task 8 - the Silhouette Illusion
 
-[Here](http://www.ee.ic.ac.uk/pcheung/teaching/DE4_DVS/assets/dancer.m4v) is video of a spinning dancer.  Play the video and looking at it for some time, you may find that the dance would suddenly spinning in the opposite direction.  The explanation for this phenomenon can be found [here](https://en.wikipedia.org/wiki/Spinning_dancer).
+[Here](http://www.ee.ic.ac.uk/pcheung/teaching/DE4_DVS/assets/dancer.m4v) is a video of a spinning dancer.  If you look at it for some time, you may find that the dancer suddenly spins in the opposite direction.  The explanation for this phenomenon can be found [here](https://en.wikipedia.org/wiki/Spinning_dancer).
 
 <video src="assets/dancer.m4v" width="640" height="640" controls></video>
 
@@ -92,7 +99,7 @@ The last task in part 1 is to consider the picture below.  How many triangles ar
 ## Part 2 - Exploring Colours in Matlab
 ---
 
-In the second part of Lab 2, you will import a full colour image from a file and map this to various colour spaces.  You will then examine what each of the components (or channels) in these colour spaces.  
+In the second part of Lab 2, you will import a full colour image from a file and map this to various colour spaces.  You will then examine each of the components (or channels) in these colour spaces.  
 
 ### Task 10 - Convert RGB image to Grayscale
 
@@ -126,11 +133,11 @@ figure              % start a new figure window
 imshow(I)
 ```
 
-It would easier to compare the two photo if we display them side-by-side with **imshowpair( )** and add a title. This can be done with:
+It would be easier to compare the two photos if we display them side-by-side with **imshowpair( )** and add a title. This can be done with:
 
 ```
 imshowpair(RGB, I, 'montage')
-title('Original colour image (left) grayscale image (right)');
+title('Original colour image (left), grayscale image (right)');
 ```
 
 ### Task 11 - Splitting an RGB image into separate channels
@@ -144,7 +151,7 @@ montage({R, G, B},'Size',[1 3])
 
 Note the following: Red peppers have a signal predominantly in the red channel. Yellow and green peppers have a signal in both the red and green channels. White objects, such as the garlic in the foreground, have a strong signal in all three channels.
 
-Examine the information shown on the right side of the Matlab window. Explain their dimensions and data type of the variables RGB, R, G, B and I.
+Examine the information shown on the right side of the Matlab window. Explain the dimensions and data types of the variables RGB, R, G, B and I.
 
 ### Task 12 - Map RGB image to HSV space and into separate channels
 
@@ -152,10 +159,22 @@ Convert the RGB image to the HSV colorspace by using the **rgb2hsv( )** function
 
 ```
 HSV = rgb2hsv(RGB);
-[HSV] = imsplit(HSV);
-montage({H,S,V}, 'Size', [1 3]))
+[H,S,V] = imsplit(HSV);
+montage({H,S,V}, 'Size', [1 3])
 ```
+
+>The three channels are shown as grayscale images with values between 0 and 1.  Hue is an angle around the colour wheel, so 0 and 1 are the **same** colour (red).  Find the red peppers in the H image.  Why are some parts black and others white?
+>
+>Compare V with the grayscale image _I_ from Task 10.  Are they the same?  Why not?
 
 ### Task 13 - Map RGB image to XYZ space
 
-Finally, map the RGB image to the XYZ colour space with the **rgb2xyz( )** function.  Examine what you get and comment.
+Finally, map the RGB image to the XYZ colour space with the **rgb2xyz( )** function.
+
+```
+XYZ = rgb2xyz(RGB);
+[X,Y,Z] = imsplit(XYZ);
+montage({X,Y,Z}, 'Size', [1 3])
+```
+
+Examine what you get and comment.  Which of the three channels tells you how bright a pixel looks?  (See Lecture 3.)
